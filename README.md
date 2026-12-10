@@ -3,7 +3,7 @@
 **Author:** Ifeoma Edeh | Power BI · DAX · exploratory analytics
 
 ## Executive summary
-A public health portfolio case study examining historical suicide mortality patterns across 101 countries, using 27,820 aggregate demographic records from 1985–2016. The objective is to support evidence-informed prevention planning, not predict individual risk.
+A public health portfolio case study examining historical suicide mortality patterns across 101 countries, using 27,820 aggregate demographic records of 32 calendar years. The objective is to support evidence-informed prevention planning, not predict individual risk.
 
 ## Analytical approach
 The supplied Power BI report contains a DAX calculation page and an exploratory dashboard with KPI cards, demographic charts, a sex slicer, Decomposition Tree and Key Influencers. Independent CSV validation complements the report.
